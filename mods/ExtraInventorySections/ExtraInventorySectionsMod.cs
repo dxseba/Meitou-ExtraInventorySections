@@ -16,6 +16,7 @@ public sealed class ExtraInventorySectionsMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new SectionSettings();
         context.AddSettings(settings);
 

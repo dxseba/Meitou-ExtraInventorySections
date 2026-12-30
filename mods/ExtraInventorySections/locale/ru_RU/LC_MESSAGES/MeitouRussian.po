@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Eyes slot"
+msgstr "Слот для глаз"
+
+msgid "Unequip before disabling. Restart to apply."
+msgstr "Оборудование перед отключением. Перезагрузите, чтобы подать заявку."
+
+msgid "Belts slot"
+msgstr "Слот для ремней"
+
+msgid "Hats slot"
+msgstr "Слот для шляп"
+
+msgid "Hands slot"
+msgstr "Слот для рук"
+
+msgid "Neck slot"
+msgstr "слот для шеи"
+
+msgid "Original's window"
+msgstr "Окно оригинала"
+
+msgid "Uses the installed original's character window layout, with its places and captions; off, or without it, the vanilla window "
+msgstr "Использует установленную макет окна персонажа оригинала с его местами и подписями; выключите или без него ванильное окно "
+
+msgid "and the places below. Restart to apply."
+msgstr "и мест, расположенных ниже. Перезагрузите, чтобы подать заявку."
+
+msgid "Section labels"
+msgstr "Раздельные этикетки"
+
+msgid "Names each section above its cells. Restart to apply."
+msgstr "Называет каждый участок над его ячейками. Перезагрузите, чтобы подать заявку."
+
+msgid "Eyes X"
+msgstr "Глаза X"
+
+msgid "Restart to apply."
+msgstr "Перезагрузите, чтобы подать заявку."
+
+msgid "Eyes"
+msgstr "Глаза"
+
+msgid "Eyes Y"
+msgstr "Глаза Y"
+
+msgid "Second belt X"
+msgstr "Второй пояс X"
+
+msgid "Second belt Y"
+msgstr "Второй пояс Y"
+
+msgid "Second hat X"
+msgstr "Вторая шляпа X"
+
+msgid "Second hat Y"
+msgstr "Вторая шляпа Y"
+
+msgid "Hands X"
+msgstr "Руки X"
+
+msgid "Hands"
+msgstr "Руки"
+
+msgid "Hands Y"
+msgstr "Руки Y"
+
+msgid "Neck X"
+msgstr "Шея X"
+
+msgid "Neck"
+msgstr "шея"
+
+msgid "Neck Y"
+msgstr "шея Y"
+
+msgid "Extra Inventory Sections Plugin"
+msgstr "Дополнительные разделы инвентаря Plugin"
